@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Kalnia+Glaze:wdth,wght@100.3,100..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Rubik+Wet+Paint&display=swap');
+*{
+	box-sizing: border-box;
+	margin: 0%;
+	padding: 0%;
+}
+/*===============
+NAVEGADOR
+=================*/
+nav{
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	height: 50px ;
+	text-align: center;
+	font-size: 27px;
+	
+}
+a{	
+	text-decoration: none;
+	color: rgb(72, 42, 47);
+}
+#hr-header{
+	border: solid 2px rgb(72, 42, 47); ;
+}
+/*===============
+PARTE INICIAL
+=================*/
+.pagina-inicial{
+	display: flex;
+	width: 100%;
+	font-family: "Cormorant Garamond", serif;
+	font-size: 40px;
+	align-items: center;
+	justify-content: space-between;
+	
+	background-color:rgb(224, 193, 179) ;	
+	height: 600px;
+}
+#nome-inicial{
+	margin-left: 90px;
+}
+#img-inicial{
+	margin-right: 80px;
+}
+#hr-inicial{
+	border: solid 2px rgb(72, 42, 47); ;
+}
+#h1{
+	margin-left: 80px;
+}
+/*===============
+SOBRE
+=================*/
+.Sobre{
+	background-color: rgb(92, 61, 65); 
+	height: 700px;
+}
+#h2-sobre{
+	font-family: "Cormorant Garamond", serif;
+	color: rgb(238, 220, 211);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 90px ;
+}
+
+.card-texto{
+	margin-left: 217px;
+	margin-right: 1000px;
+    padding: 10px 20px;
+    width: 900px;
+	height: 400px;
+    background-color: rgb(72, 42, 47);
+    border-radius: 10px;
+    padding: 10px  ;
+}
+
+#text-sobre{
+	padding: 30px 50px;
+	color: rgb(238, 220, 211);
+	font-size: 40px;
+	font-family: "Merriweather", serif;
+}
+#p{
+	margin-left: 40px;
+	color: rgb(238, 220, 211);
+}
+/*===============
+HABILIDADES
+=================*/
+.Habilidades{
+	background-color: rgb(224, 193, 179); 
+	height: 1000px;
+}
+#h2-habilidades{
+	color: rgb(72, 42, 47);
+	font-family: "Cormorant Garamond", serif;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 90px ;
+	margin-left: 50px;
+}
+.card-grande{
+	margin-left: 135px;
+    padding: 10px 20px;
+    width: 1100px;
+	height: 600px;
+    background-color: rgb(72, 42, 47);
+    border-radius: 10px;
+    padding: 10px 20px ;
+	margin-right: 250px;
+}
+.card-conteudo{
+	display: inline-block;
+	margin-left: 110px;
+    padding: 30px 10px;
+    width: 200px;
+	height: 200px;
+    background-color: rgb(59, 34, 38);
+    border-radius: 10px;
+	justify-content: center;
+	gap: 10px;
+	align-items: center;
+}
+.card-conteudo img{
+	width: 100%;
+	padding: 5px 20px;
+}
+#tres-card{
+	display: inline-flex;
+	padding: 40px 5px;
+	margin-right: 140px;	
+
+}
+/*===============
+PROJETOS
+=================*/
+.Projetos{
+	background-color: rgb(72, 42, 47);
+	height: 700px;
+}
+#h2-projetos{
+	font-family: "Cormorant Garamond", serif;
+	color: rgb(238, 220, 211);
+	text-align: center;
+	align-items: center;
+	justify-content: center;
+	font-size: 90px ;
+
+}
+.card-projetos{
+	margin-left: 190px;
+    padding: 40px 40px;
+    width: 900px;
+	height: 30px;
+    background-color: rgb(59, 34, 38);
+    border-radius: 10px;
+	justify-content: space-between;
+	align-items: center;
+}
+#texto-projetos{
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	gap: 300px;
+	font-family: "Merriweather", serif;
+	font-size: 20px;
+	color:rgb(238, 220, 211) ;
+
+}
+.card-projetos button{
+	background-color: rgb(224, 193, 179);
+	color: rgb(59, 34, 38);
+	height: 30px;
+	width: 100px;
+	font-family: "Merriweather", serif;
+	font-size: 17px;
+	border-radius: 5px;
+	border: none;
+}
+#button2{
+	gap: 190px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+/*===============
+CONTATOS
+=================*/
+.Contatos{
+	background-color: rgb(224, 193, 179);
+	height: 700px;
+}
+#h2-contatos{
+	font-family: "Cormorant Garamond", serif;
+	color: rgb(59, 34, 38);
+	text-align: center;
+	align-items: center;
+	justify-content: center;
+	font-size: 90px ;
+	padding-top: 25px;
+	margin-left: 30px;
+	margin-right: 100px;
+
+}
+.card-contatos{
+	margin-left: 200px;
+    padding: 40px 40px;
+    width: 900px;
+	height: 30px;
+    background-color: rgb(59, 34, 38);
+    border-radius: 10px;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 40px;
+}
+#texto-contatos{
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	gap: 300px;
+	font-family: "Merriweather", serif;
+	font-size: 20px;
+	color:rgb(238, 220, 211) ;
+}
+#imagens-contatos{
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	margin-left: 640px;
+	padding-top: 50px;
+	gap: 30px;
+	height: 5px;
+	width: 5px;
+}
+footer{
+	background-color: rgb(59, 34, 38);
+	color: rgb(238, 220, 211);
+	display: flex;
+	justify-content: center;
+}
